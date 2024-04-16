@@ -102,12 +102,12 @@ Translator’s addition.
 > 60% opacity
 
 
-### Add + (OET-LV)
+### Add article + (OET-LV)
 
 > orange ``#CB9169``
 
 
-### Add > (OET-LV)
+### Add extra > (OET-LV)
 
 > green ``#5EC651``
 
